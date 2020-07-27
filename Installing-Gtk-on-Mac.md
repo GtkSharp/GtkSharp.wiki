@@ -10,4 +10,5 @@ Run the following command to install brew:
 To install gtk+3 on macOS using brew, run the following command:
 ```
 brew install gtk+3
+brew install gtksourceview4
 ```
